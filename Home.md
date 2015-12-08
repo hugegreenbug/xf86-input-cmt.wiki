@@ -18,3 +18,5 @@ $ xinput --set-float-prop $DEV_ID $PROP_ID -$PROP_VAL
 $ xinput --list-props $DEV_ID | grep 'Scroll Y Out Scale'
         Scroll Y Out Scale (414):       -2.500000
 ```
+
+These can be persisted by adding to your `xorg.conf`.
